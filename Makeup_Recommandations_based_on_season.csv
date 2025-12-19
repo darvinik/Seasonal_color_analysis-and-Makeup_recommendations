@@ -1,0 +1,463 @@
+Product ID,Brand,Product Name,Product Type,Shade Name,Hex Code,Color Family,Finish,Season
+LKM002,Lakme,9 to 5 Primer + Matte Lipstick,Lipstick,Rose Day,#FFC0CB,Pink,Matte,Spring
+LKM004,Lakme,Enrich Matte Lipstick,Lipstick,OM11 Coral,#FF7F50,Coral,Matte,Spring
+LKM008,Lakme,Enrich Lip Crayon,Lipstick,Candid Coral,#FF9966,Coral,Crayon,Spring
+LKM011,Lakme,Absolute Matte Melt Liquid,Lipstick,Peach Rose,#FFDAB9,Peach,Matte,Spring
+LKM016,Lakme,9 to 5 Primer + Matte Lipstick,Lipstick,Blush Book,#F4C2C2,Pink,Matte,Spring
+B001,Lakme,Rouge Bloom Powder Blush,Blush,Vintage Rose,#DE5D83,Pink,Matte,Spring
+B003,Lakme,Face Sheer Blush,Blush,Peach Crush,#FFDAB9,Peach,Satin,Spring
+B004,Lakme,Absolute Face Stylist Blush Duos,Blush,Rose Blush,#FFB6C1,Pink,Satin,Spring
+ES001,Lakme,9 to 5 Eye Color Quartet,Eyeshadow,Tulle Pink,#FADADD,Pink,Shimmer,Spring
+ES002,Lakme,Absolute Infinity Eyeshadow Palette,Eyeshadow,Soft Coral,#F88379,Coral,Matte,Spring
+EL003,Lakme,Insta Eye Liner,Eyeliner,Bronze,#CD7F32,Bronze,Glossy,Spring
+EL004,Lakme,9 to 5 Naturale Gel Eyeliner,Eyeliner,Nude Glow,#D2B48C,Nude,Gel,Spring
+N004,Lakme,True Wear Color Crush Nail Color,Nail Color,Nude Glow,#E3BC9A,Nude,Glossy,Spring
+N008,Lakme,True Wear Nail Color,Nail Color,Apricot Shine,#FBCEB1,Apricot,Glossy,Spring
+N009,Lakme,True Wear Color Crush Nail Color,Nail Color,Blush Pink,#FFC0CB,Pink,Glossy,Spring
+CTL001,Charlotte Tilbury,Matte Revolution Lipstick,Lipstick,Pillow Talk,#CFA7A0,Nude,Matte,Spring
+CTL002,Charlotte Tilbury,Hot Lips Lipstick,Lipstick,Liv It Up,#F9B3BC,Pink,Satin,Spring
+CTL003,Charlotte Tilbury,Hot Lips Lipstick,Lipstick,Electric Poppy,#E60044,Pink,Matte,Spring
+CTL004,Charlotte Tilbury,Matte Revolution Lipstick,Lipstick,Very Victoria,#A78D84,Nude,Matte,Spring
+CTL005,Charlotte Tilbury,Hot Lips Lipstick,Lipstick,Kidman's Kiss,#E88CA4,Pink,Satin,Spring
+CTB001,Charlotte Tilbury,Cheek to Chic,Blush,Ecstasy,#F4AFA0,Coral,Satin,Spring
+CTB002,Charlotte Tilbury, Cheek to Chic,Blush,Love Glow,#F8C8D0,Pink,Satin,Spring
+CTN001,Charlotte Tilbury,Tilbury Polish Luxe Finish,Nail Color,Coral Sunset,#FF5E57,Coral,Satin,Spring
+CTN002,Charlotte Tilbury,Tilbury Polish Luxe Finish,Nail Color,Blushing Rose,#F4C2C2,Pink,Glossy,Spring
+E004,Charlotte Tilbury,Eyes to Mesmerise – Rose Gold,Eyeshadow,Rose Gold,#E6AFAF,Rose,Cream,Spring
+EY002,Charlotte Tilbury,The Classic Eyeliner,Eyeliner,Sophia,#6B4C4C,Taupe Brown,Satin,Spring
+L002,HUDA Beauty,Power Bullet Matte Lipstick,Lipstick,Interview,#C29C91,Nude,Matte,Spring
+L005,HUDA Beauty,Power Bullet Cream Glow Lipstick,Lipstick,Sweet Cheeks,#F3B0B1,Pink,Cream,Spring
+B003,HUDA Beauty,Glowish Cheeky Vegan Blush Powder,Blush,Caring Coral,#FA8C7A,Coral,Satin,Spring
+B004,HUDA Beauty,Glowish Cheeky Vegan Blush Powder,Blush,Proud Pink,#F3AABF,Pink,Glow,Spring
+N002,HUDA Beauty,Nail Polish Pro Finish,Nail Color,Sugar Blush,#F5C0BB,Pink,Glossy,Spring
+E002,HUDA Beauty,Obsessions Eyeshadow Palette,Eyeshadow,Rose Gold Remastered,#EDC1C3,Rose Gold,Metallic,Spring
+EY004,HUDA Beauty,Quick 'n Easy Precision Liner,Eyeliner,Soft Taupe,#A89F91,Taupe,Satin,Spring
+L002,MAC,Amplified Lipstick,Lipstick,Cosmo,#BA7A7D,Nude,Amplified,Spring
+L004,MAC,Satin Lipstick,Lipstick,Twig,#B37D79,Pinkish Nude,Satin,Spring
+B003,MAC,Glow Play Blush,Blush,So Natural,#DEB7A0,Nude,Sheer,Spring
+N002,MAC,Studio Nail Lacquer,Nail Color,Skin,#EAD6CA,Nude,Cream,Spring
+E005,MAC,Eyeshadow,Eyeshadow,Soft Brown,#AD8A69,Brown,Matte,Spring
+MEL001,MAC,Technakohl Liner,Eyeliner,Smoothblue,#4682B4,Blue,Satin,Spring
+MEL002,MAC,Eye Kohl,Eyeliner,Minted,#98FF98,Green,Pearl,Spring
+MNC001,MAC,Studio Nail Lacquer,Nail Color,Delicate,#FADADD,Pink,Cream,Spring
+MNC002,MAC,Studio Nail Lacquer,Nail Color,Pistachio Creme,#C0E8D5,Mint,Glossy,Spring
+MNC003,MAC,Studio Nail Lacquer,Nail Color,Pale Rose,#FFDDEE,Pink,Satin,Spring
+L002,Clinique,Pop Lip Colour + Primer,Lipstick,Bare Pop,#C9A89E,Nude,Satin,Spring
+B003,Clinique,Cheek Pop,Blush,Nude Pop,#E1B9A4,Nude,Satin,Spring
+N003,Clinique,A Different Nail Enamel,Nail Color,Birthday Suit,#EFDCCB,Nude,Cream,Spring
+E003,Clinique,All About Shadow Single,Eyeshadow,French Vanilla,#F8EBCD,Cream,Matte,Spring
+CNC001,Clinique,A Different Nail Enamel,Nail Color,Hi Sweetie,#F7786B,Pink,Glossy,Spring
+CNC002,Clinique,A Different Nail Enamel,Nail Color,Made of Steel,#D8D8D8,Silver,Metallic,Spring
+CNC003,Clinique,A Different Nail Enamel,Nail Color,Pinkini,#FFB7C5,Pink,Cream,Spring
+CNC004,Clinique,A Different Nail Enamel,Nail Color,Lovelorn Lilac,#B497BD,Lilac,Satin,Spring
+L003,Etude,Dear My Blooming Lips-Talk,Lipstick,PK004 Rose Bouquet,#F272A7,Pink,Cream,Spring
+B002,Etude,Lovely Cookie Blusher,Blush,Grapefruit Jelly,#F5A3A5,Coral Pink,Matte,Spring
+N003,Etude,Play Nail,Nail Color,PK005 Baby Bubble,#FBC5D8,Pink,Cream,Spring
+N005,Etude,Play Nail,Nail Color,GR703 Green Tea,#80A78F,Green,Glossy,Spring
+E002,Etude,Look At My Eyes Jewel,Eyeshadow,BE101 Vanilla Sugar,#F9E5D5,Cream,Shimmer,Spring
+E005,Etude,Look At My Eyes,Eyeshadow,PK003 Rose Latte,#DA8A9E,Pink,Matte,Spring
+E006 ,Etude,Look At My Eyes,Eyeliner,BE101 Brown,#9E7C59,Brown,Matte,Autumn
+B005,Etude,Lovely Cookie Blusher,Blush,Rose Honey Cookie,#F1C2B3,Rose,Cream,Spring
+L003,NARS,Satin Lipstick,Lipstick,Rosecliff,#CFA3A3,Nude Pink,Satin,Spring
+B001,NARS,Blush,Blush,Orgasm,#F27D7B,Peachy Pink,Shimmer,Spring
+B006,NARS,Blush,Blush,Luster,#F4A66A,Apricot,Shimmer,Spring
+E004,NARS,Duo Eyeshadow,Eyeshadow,Alhambra,#F5C9A6,Champagne,Shimmer,Spring
+N003,NARS,Nail Polish,Nail Color,Arabesque,#F5BFD2,Pink,Glitter,Spring
+N006,NARS,Nail Polish,Nail Color,Versailles,#FFE26F,Gold,Metallic,Spring
+EY004,NARS,Larger Than Life Eyeliner,Eyeliner,Rue Bonaparte,#E2D5C5,Beige,Creamy,Spring
+L009,NARS,Lipstick,Lipstick,Funny Face,#C21875,Magenta,Satin,Spring
+N007,NARS,Nail Polish,Nail Color,Orgasm,#F99794,Peach,Shimmer,Spring
+L010,NARS,Audacious Lipstick,Lipstick,Raquel,#F5C3A8,Nude Peach,Satin,Spring
+L003,Maybelline,Color Sensational Creamy Matte,Lipstick,Clay Crush,#C79E91,Nude,Matte,Spring
+L006,Maybelline,Color Sensational,Lipstick,Barely Bloomed,#F4C7BA,Soft Pink,Satin,Spring
+B001,Maybelline,Fit Me Blush,Blush,Rose,#EAA0B2,Pink,Matte,Spring
+B004,Maybelline,Fit Me Blush,Blush,Nude Peach,#F3B49D,Peach,Matte,Spring
+E001,Maybelline,The Nudes Eyeshadow Palette,Eyeshadow,Gold Beige,#D4B07A,Gold,Shimmer,Spring
+E005,Maybelline,The Blushed Nudes Palette,Eyeshadow,Rose Gold,#E4A6A2,Rose Gold,Shimmer,Spring
+N002,Maybelline,Color Show Nail Lacquer,Nail Color,Nude Skin,#E4C9B0,Nude,Creamy,Spring
+N005,Maybelline,Color Show Nail Lacquer,Nail Color,Lavender Lies,#BAA8D1,Lavender,Creamy,Spring
+EY004,Maybelline,TattooStudio Eyeliner Pencil,Eyeliner,Polished White,#F0F0F0,White,Matte,Spring
+L010,Maybelline,Ultimatte Lipstick,Lipstick,More Mauve,#C292A1,Mauve,Matte,Spring
+L004,Fenty Beauty,Stunna Lip Paint,Lipstick,Unlocked,#FC1C94,Pink,Matte,Spring
+B003,Fenty Beauty,Cheeks Out Freestyle Cream Blush,Blush,Petal Poppin,#F4A6B4,Pink,Creamy,Spring
+E002,Fenty Beauty,Snap Shadows Eyeshadow Palette,Eyeshadow,Rose,#E8B1B5,Rose,Shimmer,Spring
+E005,Fenty Beauty,Snap Shadows Palette,Eyeshadow,Peach,#F4B393,Peach,Matte,Spring
+N001,Fenty Beauty,Nail Polish (Conceptual Entry),Nail Color,Lilac Moon,#BCA9D4,Lavender,Glossy,Spring
+N004,Fenty Beauty,Nail Polish (Conceptual Entry),Nail Color,Bare Brunch,#E4C6B3,Nude,Glossy,Spring
+EY003,Fenty Beauty,Flyliner Longwear Liquid Eyeliner,Eyeliner,In Big Truffle,#4B3621,Brown,Glossy,Spring
+L002,NYX,Butter Gloss,Lipstick,Tiramisu,#D4A19C,Nude,Glossy,Spring
+L005,NYX,Shout Loud Satin Lipstick,Lipstick,Cali,#E05486,Pink,Satin,Spring
+B001,NYX,Sweet Cheeks Soft Cheek Tint,Blush,Showgirl,#D7567F,Rose,Dewy,Spring
+E002,NYX,Ultimate Shadow Palette,Eyeshadow,Brights,#F25CA0,Multicolor,Satin,Spring
+E003,NYX,Jumbo Eye Pencil,Eyeshadow,Yogurt,#EBC1B0,Nude,Shimmer,Spring
+N001,NYX,Nail Lacquer (Conceptual Entry),Nail Color,Rose Petal,#FBB0B3,Pink,Glossy,Spring
+EY004,NYX,Epic Wear Liquid Liner,Eyeliner,White,#FFFFFF,White,Matte,Spring
+L001,Tir Tir,Dewy Glow Lip Tint,Lipstick,Rosy Blush,#D88388,Rose,Glossy,Spring
+L005,Tir Tir,Glossy Tint Balm,Lipstick,Pink Cloud,#F6BDC0,Pink,Glossy,Spring
+B002,Tir Tir,Petal Flush Blush,Blush,Baby Rose,#FFC0CB,Pink,Matte,Spring
+E002,Tir Tir,Crystal Dust Shadow,Eyeshadow,Champagne Light,#ECD9C6,Champagne,Shimmer,Spring
+E004,Tir Tir,Sparkling Eye Dust,Eyeshadow,Lavender Mist,#B497BD,Purple,Glitter,Spring
+N001,Tir Tir,Glossy Nail Enamel,Nail Color,Pink Petal,#F8C3D4,Pink,Glossy,Spring
+N005,Tir Tir,Nail Dew Tints,Nail Color,Lavender Fog,#C8A2C8,Lavender,Satin,Spring
+EY003,Tir Tir,Sparkle Line Pencil,Eyeliner,Pearl White,#F6F6F6,White,Shimmer,Spring
+L002,Rare Beauty,With Gratitude Dewy Lip Balm,Lipstick,Empathy,#C56C6C,Rose,Dewy,Spring
+B004,Rare Beauty,Stay Vulnerable Melting Blush,Blush,Nearly Neutral,#C49F8B,Nude,Satin,Spring
+B005,Rare Beauty,Soft Pinch Liquid Blush,Blush,Hope,#F8AFA6,Pink,Dewy,Spring
+E004,Rare Beauty,Stay Vulnerable Liquid Eyeshadow,Eyeshadow,Nearly Neutral,#C8AD98,Nude,Satin,Spring
+N001,Rare Beauty,Nail Harmony Collection,Nail Color,Rare Rosé,#E3A6B3,Pink,Glossy,Spring
+EY004,Rare Beauty,Stay Vulnerable Eye Liner Pencil,Eyeliner,Champagne Glow,#F7E7CE,Champagne,Shimmer,Spring
+EY006,Rare Beauty,Stay Vulnerable Eye Liner Pencil,Eyeliner,Rose Dust,#C9A29B,Rose,Satin,Spring
+LKM003,Lakme,Enrich Satin Lip Color,Lipstick,P165 Pink,#FFB6C1,Pink,Satin,Summer
+LKM006,Lakme,9 to 5 Primer + Matte Lipstick,Lipstick,Pink Perfect,#FF69B4,Pink,Matte,Summer
+LKM010,Lakme,Absolute Matte Ultimate,Lipstick,Brunch Nude,#DEB887,Nude,Matte,Summer
+LKM018,Lakme,Absolute Matte Melt Mini,Lipstick,Coral Latte,#FFA07A,Coral,Matte,Summer
+LKM019,Lakme,Absolute Lip Pout Matte,Lipstick,Tangerine Touch,#FF6347,Orange,Matte,Summer
+B002,Lakme,Rouge Bloom Powder Blush,Blush,Pink Blossom,#FFB6C1,Pink,Matte,Summer
+N001,Lakme,True Wear Color Crush Nail Color,Nail Color,Shade 23,#FF4500,Orange,Glossy,Summer
+N005,Lakme,True Wear Color Crush Nail Color,Nail Color,Royal Blue,#4169E1,Blue,Glossy,Summer
+N010,Lakme,True Wear Color Crush Nail Color,Nail Color,Peach Perfect,#FFDAB9,Peach,Glossy,Summer
+LKM021,Lakme,Eyeconic Kajal,Eyeshadow,04 Copper,#B87333,Copper,Matte,Summer
+LKM007,Lakme,Eyeconic Liquid Eyeliner,Eyeliner,Black,#000000,Black, Matte,Summer
+L004,Charlotte Tilbury,Matte Revolution Lipstick,Lipstick,Sexy Sienna,#F77C5D,Coral,Matte,Summer
+L007,Charlotte Tilbury,Hot Lips Lipstick,Lipstick,Kim K.W.,#F6D3CB,Nude,Cream,Summer
+L012,Charlotte Tilbury,K.I.S.S.I.N.G Lipstick,Lipstick,Coral Kiss,#FA8072,Coral,Glossy,Summer
+L015,Charlotte Tilbury,Hot Lips Lipstick,Lipstick,Bosworth’s Beauty,#D60055,Rose,Matte,Summer
+L018,Charlotte Tilbury,Matte Revolution Lipstick,Lipstick,Super Cindy,#D5726B,Peach,Matte,Summer
+B002,Charlotte Tilbury,Cheek to Chic,Blush,Love Glow,#FFB6B9,Pink,Glow,Summer
+N001,Charlotte Tilbury,Tilbury Polish Luxe Finish,Nail Color,Tilbury Nude,#D8B2A1,Nude,Glossy,Summer
+N004,Charlotte Tilbury,Tilbury Polish Luxe Finish,Nail Color,Soft Mauve,#B49EAC,Mauve,Matte,Summer
+E002,Charlotte Tilbury,Pillow Talk Dreams Palette,Eyeshadow,Pillow Smoke,#8C6A68,Brown,Matte,Summer
+EY004,Charlotte Tilbury,Colour Chameleon,Eyeliner,Champagne Diamonds,#F7E7CE,Champagne,Shimmer,Summer
+L004,HUDA Beauty,Liquid Matte Lipstick,Lipstick,Bombshell,#D9988D,Peach,Matte,Summer
+L008,HUDA Beauty,Power Bullet Cream Glow Lipstick,Lipstick,Habibi Club,#ED7F7E,Coral,Glossy,Summer
+B002,HUDA Beauty,Glowish Cheeky Vegan Blush Powder,Blush,Healthy Peach,#F9A07A,Peach,Glow,Summer
+N004,HUDA Beauty,Nail Polish Pro Finish,Nail Color,Creamsicle,#FFD2A6,Peach,Glossy,Summer
+E004,HUDA Beauty,Obsessions Eyeshadow Palette,Eyeshadow,Coral Obsessions,#FF7F50,Coral,Matte,Summer
+HDB005,HUDA Beauty,Life Liner Quick 'N Easy,Eyeliner,Soft Brown,#8B5F4D,Brown,Matte,Summer
+L005,MAC,Matte Lipstick,Lipstick,Lady Danger,#E9443E,Orange Red,Matte,Summer
+B001,MAC,Powder Blush,Blush,Melba,#E7A17A,Peach,Matte,Summer
+N003,MAC,Studio Nail Lacquer,Nail Color,Impassioned,#F85D73,Pink,Cream,Summer
+E004,MAC,Eyeshadow,Eyeshadow,Amber Lights,#D79F61,Amber,Frost,Summer
+EY005,MAC,Technakohl Liner,Eyeliner,Uniformly Blue,#2F3C91,Blue,Satin,Summer
+L003,Clinique,Pop Lip Colour + Primer,Lipstick,Wow Pop,#F62476,Pink,Cream,Summer
+B001,Clinique,Cheek Pop,Blush,Melon Pop,#FDBCA5,Peach,Satin,Summer
+N001,Clinique,A Different Nail Enamel,Nail Color,Hi Sweetie,#E03A45,Coral,Glossy,Summer
+N004,Clinique,A Different Nail Enamel,Nail Color,Really Rio,#E5745A,Coral,Glossy,Summer
+E004,Clinique,All About Shadow Single,Eyeshadow,Pacific Coast,#4B8BBE,Blue,Frost,Summer
+EY004,Clinique,Quickliner for Eyes Intense,Eyeliner,Intense Midnight,#2F4B7C,Blue,Satin,Summer
+L004,Etude,Fixing Tint,Lipstick,Coral Dew,#FF8B6A,Coral,Satin,Summer
+L005,Etude,Dear Darling Water Tint,Lipstick,Orange Ade,#FF6D3A,Orange,Tint,Summer
+B001,Etude,Lovely Cookie Blusher,Blush,Peach Choux Wafers,#FFD6B4,Peach,Soft Matte,Summer
+N002,Etude,Play Nail,Nail Color,OR204 Papaya Jam,#FF934F,Orange,Glossy,Summer
+E003,Etude,Look At My Eyes,Eyeshadow,OR205 Sunset Glow,#FF7B54,Orange,Glitter,Summer
+EY005,Etude,Oh M’Eye Line,Eyeliner,Navy Blue,#3B5BA0,Blue,Liquid,Summer
+N007,Etude,Play Nail,Nail Color,YE502 Lemon Tart,#FCE883,Yellow,Glossy,Summer
+L006,NARS,Lipstick,Lipstick,Schiap,#FF3E96,Fuchsia,Matte,Summer
+B002,NARS,Blush,Blush,Torrid,#FF5E50,Coral,Shimmer,Summer
+B004,NARS,Blush,Blush,Deep Throat,#F8B3A0,Peach,Sheer,Summer
+E003,NARS,Single Eyeshadow,Eyeshadow,Baby Jane,#99C0D2,Blue,Matte,Summer
+N004,NARS,Nail Polish,Nail Color,Thasos,#B6D8C4,Mint Green,Glossy,Summer
+EY003,NARS,High-Pigment Longwear Eyeliner,Eyeliner,Ocean Drive,#247BA0,Teal Blue,Satin,Summer
+B007,NARS,Blush,Blush,Exhibit A,#FF2400,Orange-Red,Matte,Summer
+EY005,NARS,Larger Than Life Eyeliner,Eyeliner,Abbey Road,#4169E1,Royal Blue,Satin,Summer
+L005,Maybelline,Ultimatte Slim Lipstick,Lipstick,More Scarlet,#D01E2B,Red,Matte,Summer
+B002,Maybelline,Fit Me Blush,Blush,Coral,#F76C5E,Coral,Matte,Summer
+B003,Maybelline,Cheek Heat Gel Cream Blush,Blush,Fuchsia Spark,#E84496,Fuchsia,Dewy,Summer
+E006,Maybelline,Lemonade Craze Palette,Eyeshadow,Citrus Crush,#FDC04F,Yellow,Matte,Summer
+N004,Maybelline,Color Show Nail Lacquer,Nail Color,Mint Mojito,#B5E5C2,Mint,Glossy,Summer
+EY005,Maybelline,Hyper Glossy Liquid Liner,Eyeliner,Turquoise Flash,#1AB2B8,Teal,Glossy,Summer
+E007,Maybelline,City Mini Palette,Eyeshadow,Rooftop Bronzes,#C9A679,Bronze,Metallic,Summer
+N008,Maybelline,Color Show Nail Lacquer,Nail Color,Blueberry Ice,#94B3CE,Blue,Glossy,Summer
+L003,Fenty Beauty,Gloss Bomb Universal Lip Luminizer,Lipstick,Fenty Glow,#D88E85,Nude,Glossy,Summer
+L006,Fenty Beauty,Gloss Bomb Heat,Lipstick,Hot Cherry,#B91C36,Cherry Red,Glossy,Summer
+B002,Fenty Beauty,Cheeks Out Freestyle Cream Blush,Blush,Summertime Wine,#B4557B,Rose,Creamy,Summer
+B004,Fenty Beauty,Cheeks Out Freestyle Cream Blush,Blush,Daiquiri Dip,#FB6B60,Coral,Creamy,Summer
+B005,Fenty Beauty,Match Stix Shimmer Skinstick,Blush,Chili Mango,#FF8040,Orange,Shimmer,Summer
+E004,Fenty Beauty,Killawatt Foil Freestyle Highlighter Duo,Eyeshadow,Sand Castle,#CFC3C2,Taupe,Metallic,Summer
+N002,Fenty Beauty,Nail Polish (Conceptual Entry),Nail Color,Mami Mango,#FFAA4D,Orange,Creamy,Summer
+N005,Fenty Beauty,Nail Polish (Conceptual Entry),Nail Color,Coral Craze,#FF6D5B,Coral,Shimmer,Summer
+EY004,Fenty Beauty,Flypencil Longwear Eyeliner,Eyeliner,Lady Lagoon,#00BFFF,Blue,Matte,Summer
+L004,NYX,Lingerie XXL Matte Liquid Lipstick,Lipstick,Warm Up,#B5675D,Rose,Matte,Summer
+B002,NYX,Bare With Me Cheek Serum,Blush,Sunkissed,#F37355,Coral,Sheer,Summer
+B003,NYX,Sweet Cheeks Matte Blush,Blush,Summer Breeze,#FBA9A5,Peach,Matte,Summer
+B004,NYX,Wonder Stick Blush,Blush,Coral & Deep Peach,#F88262,Coral,Creamy,Summer
+N002,NYX,Nail Lacquer (Conceptual Entry),Nail Color,Electric Mint,#6EE7B7,Mint Green,Creamy,Summer
+EY002,NYX,Jumbo Eye Pencil,Eyeliner,Cobalt Blue,#0047AB,Blue,Satin,Summer
+NYX012,NYX,Ultimate Shadow Palette, Eyeshadow,Cool Neutral Rose,#D8A39D,Pink,Satin,Summer
+B001,Tir Tir,Bloom Cheek Veil,Blush,Coral Sunset,#F88379,Coral,Satin,Summer
+B004,Tir Tir,Dewdrop Cheek Tint,Blush,Peach Whisper,#F9AFAF,Peach,Dewy,Summer
+E003,Tir Tir,Mood Tone Palette,Eyeshadow,Bronze Breeze,#B76E5A,Bronze,Satin,Summer
+N003,Tir Tir,Nail Dew Tints,Nail Color,Coral Pop,#F76C5E,Coral,Creamy,Summer
+EY006,Tir Tir,Mood Ink Liquid Liner,Eyeliner,Sapphire Blue,#3B6AA0,Blue,Satin,Summer
+L005,Rare Beauty,With Gratitude Dewy Lip Balm,Lipstick,Thankful,#AD796E,Nude,Glossy,Summer
+L006,Rare Beauty,Kind Words Matte Lipstick,Lipstick,Lively,#EB6C72,Coral,Matte,Summer
+B001,Rare Beauty,Soft Pinch Liquid Blush,Blush,Joy,#F9846B,Coral,Dewy,Summer
+E003,Rare Beauty,Confident Energy Eyeshadow Palette,Eyeshadow,Grateful Gold,#E3B44B,Gold,Shimmer,Summer
+N003,Rare Beauty,Nail Harmony Collection,Nail Color,Coral Crush,#FF7F50,Coral,Satin,Summer
+N005,Rare Beauty,Nail Harmony Collection,Nail Color,Golden Hour,#F4C542,Yellow,Glossy,Summer
+EY005,Rare Beauty,Perfect Strokes Matte Liquid Liner,Eyeliner,Navy Sky,#304C89,Navy,Matte,Summer
+LKM005,Lakme,Absolute Matte Melt Liquid,Lipstick,Wine N Dine,#6B0E23,Burgundy,Matte,Autumn
+LKM013,Lakme,9 to 5 Primer + Matte Lipstick,Lipstick,Coffee Command,#6F4E37,Brown,Matte,Autumn
+LKM014,Lakme,Enrich Matte Lipstick,Lipstick,PM11 Mauve,#B784A7,Mauve,Matte,Autumn
+LKM015,Lakme,Absolute Argan Oil Lip Color,Lipstick,Smooth Merlot,#800000,Maroon,Satin,Autumn
+LKM020,Lakme,Absolute Matte Melt Liquid,Lipstick,Nude Hit,#C2B280,Nude,Matte,Autumn
+N009,Lakme,True Wear Color Crush Nail Color,Nail Color,Golden Glitter,#FFD700,Gold,Glitter,Autumn
+E002,Lakme,Absolute Spotlight Eye Shadow Palette,Eyeshadow,Sundowner,#FF6347,Orange,Matte,Autumn
+E004,Lakme,Absolute Spotlight Eye Shadow Palette,Eyeshadow,Berry Martini,#800020,Berry,Matte,Autumn
+EL001,Lakme,Absolute Shine Line Eyeliner,Eyeliner,Sparkling Olive,#808000,Olive,Glossy,Autumn
+L002,Charlotte Tilbury,K.I.S.S.I.N.G Lipstick,Lipstick,Stoned Rose,#B2665D,Rose,Satin,Autumn
+L006,Charlotte Tilbury,K.I.S.S.I.N.G Lipstick,Lipstick,Hepburn Honey,#B96A4D,Brown,Satin,Autumn
+L010,Charlotte Tilbury,Hot Lips Lipstick,Lipstick,Tell Laura,#DC143C,Red,Matte,Autumn
+L014,Charlotte Tilbury,Matte Revolution Lipstick,Lipstick,Birkin Brown,#5C4033,Brown,Matte,Autumn
+L017,Charlotte Tilbury,Matte Revolution Lipstick,Lipstick,Love Liberty,#9B1B30,Berry,Matte,Autumn
+B003,Charlotte Tilbury,Pillow Talk Matte Beauty Blush Wand,Blush,Pillow Talk,#DB9597,Rose,Matte,Autumn
+B005,Charlotte Tilbury,Cheek to Chic,Blush,Walk of No Shame,#C54A51,Brick Rose,Satin,Autumn
+N006,Charlotte Tilbury,Tilbury Polish Luxe Finish,Nail Color,Burnt Copper,#B14D34,Copper,Metallic,Autumn
+E001,Charlotte Tilbury,Luxury Palette – The Bella Sofia,Eyeshadow,Bronze Sparkle,#AA6C39,Bronze,Shimmer,Autumn
+E005,Charlotte Tilbury,Luxury Palette – Queen of Glow,Eyeshadow,Burnt Gold,#B87333,Gold,Shimmer,Autumn
+EY001,Charlotte Tilbury,Rock 'n' Kohl Eyeliner,Eyeliner,Barbarella Brown,#4A2C2A,Brown,Matte,Autumn
+L003,HUDA Beauty,Liquid Matte Lipstick,Lipstick,Trendsetter,#AF6F57,Brown,Matte,Autumn
+L007,HUDA Beauty,Power Bullet Matte Lipstick,Lipstick,Rendezvous,#7D3C41,Plum,Matte,Autumn
+B001,HUDA Beauty,Glowish Cheeky Vegan Blush Powder,Blush,Berry Juicy,#AA3E4A,Berry,Satin,Autumn
+B005,HUDA Beauty,Glowish Cheeky Vegan Blush Powder,Blush,Sassy Sienna,#C1574C,Terracotta,Matte,Autumn
+N003,HUDA Beauty,Nail Polish Pro Finish,Nail Color,Mocha Brownie,#8B5E3C,Brown,Matte,Autumn
+E001,HUDA Beauty,Obsessions Eyeshadow Palette,Eyeshadow,Nude Rich - Copper,#B86B4C,Copper,Shimmer,Autumn
+E005,HUDA Beauty,Obsessions Eyeshadow Palette,Eyeshadow,Topaz Obsessions,#D2691E,Amber,Shimmer,Autumn
+EY002,HUDA Beauty,Creamy Kohl Longwear Eye Pencil,Eyeliner,Rich Brown,#4B3621,Brown,Satin,Autumn
+EY005,HUDA Beauty,Waterproof Liquid Eyeliner,Eyeliner,Midnight Plum,#4B0E2A,Plum,Glossy,Autumn
+L003,MAC,Powder Kiss Lipstick,Lipstick,Devoted to Chili,#9C4D43,Brick,Soft Matte,Autumn
+L006,MAC,Powder Kiss Velvet Blur,Lipstick,Marrakesh Mere,#8B3E2F,Brown,Soft Matte,Autumn
+B002,MAC,Powder Blush,Blush,Desert Rose,#C3777E,Mauve,Matte,Autumn
+N005,MAC,Studio Nail Lacquer,Nail Color,Earthly Harmony,#8B6B5A,Taupe,Matte,Autumn
+E001,MAC,Eyeshadow,Eyeshadow,Cranberry,#9A2E47,Berry,Frost,Autumn
+E003,MAC,Eyeshadow,Eyeshadow,Woodwinked,#BA8C63,Bronze,Veluxe,Autumn
+EY002,MAC,Eye Kohl,Eyeliner,Teddy,#5E4630,Brown,Pearl,Autumn
+L004,Clinique,Pop Lip Colour + Primer,Lipstick,Cola Pop,#5B2C29,Brown,Satin,Autumn
+L005,Clinique,Almost Lipstick,Lipstick,Black Honey,#5A2E2E,Berry,Sheer,Autumn
+B002,Clinique,Cheek Pop,Blush,Plum Pop,#C2628D,Plum,Satin,Autumn
+B004,Clinique,Cheek Pop,Blush,Cola Pop,#7B3E3E,Brownish Red,Satin,Autumn
+E001,Clinique,All About Shadow Duo,Eyeshadow,Uptown Downtown,#78615B,Taupe,Soft Shimmer,Autumn
+E002,Clinique,All About Shadow Quad,Eyeshadow,Morning Java,#A27862,Neutral,Satin,Autumn
+EY002,Clinique,Quickliner for Eyes Intense,Eyeliner,Intense Ivy,#3A5D3A,Green,Satin,Autumn
+EY003,Clinique,Quickliner for Eyes Intense,Eyeliner,Intense Peridot,#76855D,Olive,Pearl,Autumn
+L002,Etude,Fixing Tint,Lipstick,Vintage Red,#A32020,Red,Matte,Autumn
+L006,Etude,Fixing Tint,Lipstick,Midnight Mauve,#7B4F5C,Mauve,Matte,Autumn
+B004,Etude,Lovely Cookie Blusher,Blush,Rose Macaron,#D9737D,Rose,Matte,Autumn
+N004,Etude,Play Nail,Nail Color,BE102 Almond Latte,#D4B6A8,Nude,Satin,Autumn
+E001,Etude,Look At My Eyes,Eyeshadow,BR402 Cafe Mocha,#8A5C4B,Brown,Shimmer,Autumn
+E006,Etude,Look At My Eyes Jewel,Eyeshadow,GR702 Olive Gold,#8B8B57,Green,Glitter,Autumn
+EY002,Etude,Drawing Show Creamy Pencil,Eyeliner,Brown,#5A4331,Brown,Creamy,Autumn
+EY004,Etude,Drawing Show Brush Liner,Eyeliner,Olive Brown,#7C6F54,Olive,Matte,Autumn
+L001,NARS,Audacious Lipstick,Lipstick,Anita,#C796A8,Mauve,Satin,Autumn
+L005,NARS,Lipstick,Lipstick,Dolce Vita,#B76E79,Rose,Sheer,Autumn
+L007,NARS,Powermatte Lip Pigment,Lipstick,American Woman,#A15A5F,Dusty Rose,Matte,Autumn
+B005,NARS,Blush,Blush,Lovejoy,#B07564,Bronze,Shimmer,Autumn
+E001,NARS,Single Eyeshadow,Eyeshadow,Sophia,#8B6E64,Brown,Matte,Autumn
+E005,NARS,Single Eyeshadow,Eyeshadow,Earthshine,#A1836E,Taupe,Glitter,Autumn
+N002,NARS,Nail Polish (Limited Edition),Nail Color,Zakynthos,#B49F89,Nude Brown,Cream,Autumn
+EY002,NARS,High-Pigment Longwear Eyeliner,Eyeliner,Mambo,#4C2B2B,Brown,Matte,Autumn
+E007,NARS,Duo Eyeshadow,Eyeshadow,Kalahari,#A97C50,Bronze,Satin,Autumn
+B008,NARS,Blush,Blush,Madly,#D2A588,Beige,Sheer,Autumn
+L002,Maybelline,Color Sensational Creamy Matte,Lipstick,Touch of Spice,#9B5E62,Mauve,Matte,Autumn
+L007,Maybelline,SuperStay Matte Ink Lipstick,Lipstick,Lover,#B86C88,Rose,Matte,Autumn
+B005,Maybelline,Master Blush Palette,Blush,Bold Berry,#B3376F,Berry,Shimmer,Autumn
+E002,Maybelline,City Mini Palette,Eyeshadow,Concrete Runway,#8C8C8C,Grey,Satin,Autumn
+E003,Maybelline,Color Tattoo 24HR Eyeshadow,Eyeshadow,Bad to the Bronze,#755A4A,Bronze,Metallic,Autumn
+N006,Maybelline,Superstay Nail Color,Nail Color,Keep It Red,#BF0D27,Red,Glossy,Autumn
+EY001,Maybelline,TattooStudio Gel Eyeliner,Eyeliner,Bold Brown,#4A3220,Brown,Matte,Autumn
+L009,Maybelline,Color Sensational Lipstick,Lipstick,Plum Perfect,#6E2E51,Plum,Satin,Autumn
+B007,Maybelline,Cheek Heat Gel Blush,Blush,Nude Burn,#DA9889,Nude,Dewy,Autumn
+L002,Fenty Beauty,Mattemoiselle Plush Matte Lipstick,Lipstick,Spanked,#A85266,Mauve,Matte,Autumn
+L007,Fenty Beauty,Slip Shine Sheer Shiny Lipstick,Lipstick,Goji Gang,#9D4055,Berry,Sheer,Autumn
+B001,Fenty Beauty,Cheeks Out Freestyle Cream Blush,Blush,Drama Cla$$,#BE5C8E,Berry,Creamy,Autumn
+E001,Fenty Beauty,Snap Shadows Mix & Match Eyeshadow,Eyeshadow,Deep Neutrals,#734B3F,Brown,Matte,Autumn
+N006,Fenty Beauty,Nail Polish (Conceptual Entry),Nail Color,Cocoa Chill,#5C4033,Brown,Glossy,Autumn
+EY002,Fenty Beauty,Flypencil Longwear Pencil Eyeliner,Eyeliner,Purple Stuff,#7C5DA8,Purple,Satin,Autumn
+L001,NYX,Soft Matte Lip Cream,Lipstick,Copenhagen,#6B2737,Berry,Matte,Autumn
+L007,NYX,Fat Oil Lip Drip,Lipstick,Supermodel,#AC4C85,Mauve,Glossy,Autumn
+E001,NYX,Ultimate Shadow Palette,Eyeshadow,Warm Neutrals,#B86B54,Brown,Matte,Autumn
+E004,NYX,Pigment Primer Shadow,Eyeshadow,Olive Twist,#808000,Green,Satin,Autumn
+E006,NYX,Jumbo Eye Pencil,Eyeshadow,Iced Mocha,#C3A27B,Brown,Shimmer,Autumn
+N003,NYX,Nail Lacquer (Conceptual Entry),Nail Color,Cocoa Bean,#5B3A29,Brown,Glossy,Autumn
+N005,NYX,Nail Lacquer (Conceptual Entry),Nail Color,Plum Whirl,#702963,Plum,Satin,Autumn
+EY003,NYX,Slide On Eye Pencil,Eyeliner,Golden Olive,#9A9F3E,Olive,Metallic,Autumn
+EY006,NYX,Epic Ink Liner,Eyeliner,Brown,#4B3621,Brown,Glossy,Autumn
+L002,Tir Tir,Mood Matte Lipstick,Lipstick,Brick Coral,#D25A4B,Coral,Matte,Autumn
+L006,Tir Tir,Mood Matte Lipstick,Lipstick,Dusty Rose,#C48E95,Nude,Matte,Autumn
+B005,Tir Tir,Bloom Cheek Veil,Blush,Warm Honey,#C67D4E,Nude,Satin,Autumn
+E001,Tir Tir,Soft Bloom Eyeshadow Quad,Eyeshadow,Mauve Garden,#9D5B8B,Mauve,Matte,Autumn
+E005,Tir Tir,Crystal Dust Shadow,Eyeshadow,Copper Fire,#B65F40,Copper,Shimmer,Autumn
+N002,Tir Tir,Crystal Shine Nail,Nail Color,Berry Charm,#B03557,Berry,Shimmer,Autumn
+N006,Tir Tir,Nail Glow Gloss,Nail Color,Autumn Spice,#A0522D,Brown,Glossy,Autumn
+EY002,Tir Tir,Silk Glide Gel Liner,Eyeliner,Bronze Glimmer,#B87333,Bronze,Metallic,Autumn
+EY004,Tir Tir,Mood Ink Liquid Liner,Eyeliner,Espresso Brown,#4B3621,Brown,Glossy,Autumn
+L001,Rare Beauty,Lip Soufflé Matte Lip Cream,Lipstick,Inspire,#C62828,Red,Matte,Autumn
+L003,Rare Beauty,Kind Words Matte Lipstick,Lipstick,Humble,#B87C8D,Mauve,Matte,Autumn
+B002,Rare Beauty,Stay Vulnerable Melting Blush,Blush,Nearly Mauve,#B07789,Mauve,Creamy,Autumn
+E001,Rare Beauty,Discovery Eyeshadow Palette,Eyeshadow,Believe,#A27C9A,Purple,Matte,Autumn
+E005,Rare Beauty,Discovery Eyeshadow Palette,Eyeshadow,Genuine Copper,#B36D51,Copper,Shimmer,Autumn
+N004,Rare Beauty,Nail Harmony Collection,Nail Color,Soft Taupe,#D2B1A3,Nude,Creamy,Autumn
+EY003,Rare Beauty,Perfect Strokes Matte Liquid Liner,Eyeliner,Brown Harmony,#3F2A1D,Brown,Matte,Autumn
+LKM001,Lakme,9 to 5 Primer + Matte Lipstick,Lipstick,Red Coat,#B22222,Red,Matte,Winter
+LKM007,Lakme,Absolute Matte Melt Mini,Lipstick,Mulberry Feast,#70193D,Purple,Matte,Winter
+LKM009,Lakme,9 to 5 Weightless Mousse,Lipstick,Crimson Silk,#8B0000,Red,Mousse,Winter
+LKM012,Lakme,Enrich Satin Lipstick,Lipstick,R359 Red,#C41E3A,Red,Satin,Winter
+LKM017,Lakme,Enrich Lip Crayon,Lipstick,Berry Red,#B22222,Berry,Crayon,Winter
+N002,Lakme,Glitterati Collection Shine Nail Color,Nail Color,Sparkling Berry,#800020,Berry,Glitter,Winter
+N003,Lakme,True Wear Color Crush Nail Color,Nail Color,Classic Red,#B22222,Red,Glossy,Winter
+N008,Lakme,True Wear Color Crush Nail Color,Nail Color,Midnight Black,#000000,Black,Glossy,Winter
+N011,Lakme,True Wear Color Crush Nail Color,Nail Color,Berry Bliss,#8A2BE2,Berry,Glossy,Winter
+N012,Lakme,True Wear Color Crush Nail Color,Nail Color,Silver Sparkle,#C0C0C0,Silver,Glitter,Winter
+E001,Lakme,Absolute Spotlight Eye Shadow Palette,Eyeshadow,Smokin Glam,#696969,Grey,Shimmer,Winter
+E003,Lakme,Absolute Infinity Eyeshadow Palette,Eyeshadow,Midnight Magic,#191970,Blue,Shimmer,Winter
+EL002,Lakme,9 to 5 Eyeconic Liquid Eyeliner,Eyeliner,Black,#000000,Black,Matte,Winter
+L003,Charlotte Tilbury,Matte Revolution Lipstick,Lipstick,Red Carpet Red,#A40034,Red,Matte,Winter
+L005,Charlotte Tilbury,K.I.S.S.I.N.G Lipstick,Lipstick,Velvet Underground,#800040,Berry,Cream,Winter
+L009,Charlotte Tilbury,Matte Revolution Lipstick,Lipstick,Glastonberry,#6C1E38,Plum,Matte,Winter
+L011,Charlotte Tilbury,Matte Revolution Lipstick,Lipstick,Amazing Amal,#880E4F,Wine,Matte,Winter
+L020,Charlotte Tilbury,K.I.S.S.I.N.G Lipstick,Lipstick,Night Crimson,#5A2D40,Deep Berry,Satin,Winter
+B004,Charlotte Tilbury,Cheek to Chic,Blush,The Climax,#A73A3A,Berry,Shimmer,Winter
+N002,Charlotte Tilbury,Tilbury Polish Luxe Finish,Nail Color,Crimson Kiss,#8B1A1A,Red,Glossy,Winter
+N005,Charlotte Tilbury,Tilbury Polish Luxe Finish,Nail Color,Regal Ruby,#891E38,Deep Red,Shimmer,Winter
+E003,Charlotte Tilbury,Luxury Palette – The Rebel,Eyeshadow,Emerald Envy,#3B7D5B,Green,Metallic,Winter
+EY003,Charlotte Tilbury,Rock 'n' Kohl Eyeliner,Eyeliner,Bedroom Black,#1C1C1C,Black,Matte,Winter
+L001,HUDA Beauty,Power Bullet Matte Lipstick,Lipstick,El Cinco de Mayo,#B61032,Red,Matte,Winter
+L006,HUDA Beauty,Liquid Matte Lipstick,Lipstick,Heartbreaker,#B91E3C,Crimson,Matte,Winter
+N001,HUDA Beauty,Nail Polish Pro Finish,Nail Color,Cherry Soda,#A2142B,Red,Glossy,Winter
+N005,HUDA Beauty,Nail Polish Pro Finish,Nail Color,Purple Vibes,#7A3B69,Purple,Shimmer,Winter
+E003,HUDA Beauty,Obsessions Eyeshadow Palette,Eyeshadow,Emerald Obsessions,#3C9E73,Green,Metallic,Winter
+EY001,HUDA Beauty,Life Liner Double Ended Eyeliner,Eyeliner,Very Vanta,#0B0B0B,Black,Matte,Winter
+EY003,HUDA Beauty,Creamy Kohl Longwear Eye Pencil,Eyeliner,Sapphire Blue,#273BE2,Blue,Satin,Winter
+L001,MAC,Retro Matte Lipstick,Lipstick,Ruby Woo,#B11226,Red,Matte,Winter
+B004,MAC,Powder Blush,Blush,Breezy,#923A65,Berry,Sheertone,Winter
+N001,MAC,Studio Nail Lacquer,Nail Color,Flaming Rose,#C41D2E,Red,Glossy,Winter
+N004,MAC,Studio Nail Lacquer,Nail Color,Midnight Storm,#2E2F5B,Blue,Glossy,Winter
+E002,MAC,Eyeshadow,Eyeshadow,Satin Taupe,#7E6B62,Taupe,Satin,Winter
+EY001,MAC,Technakohl Liner,Eyeliner,Graphblack,#1C1C1C,Black,Matte,Winter
+EY003,MAC,Technakohl Liner,Eyeliner,Risque,#8A3068,Plum,Matte,Winter
+EY004,MAC,Liquidlast Liner,Eyeliner,Point Black,#141518,Black,Glossy,Winter
+L001,Clinique,Pop Lip Colour + Primer,Lipstick,Cherry Pop,#B01A3C,Red,Satin,Winter
+L006,Clinique,Pop Reds Lipstick,Lipstick,Red Hot,#D0131F,Red,Matte,Winter
+N002,Clinique,A Different Nail Enamel,Nail Color,Made of Steel,#707070,Grey,Metallic,Winter
+E005,Clinique,All About Shadow Single,Eyeshadow,Graphite,#494949,Grey,Matte,Winter
+EY001,Clinique,Quickliner for Eyes Intense,Eyeliner,Intense Ebony,#1A1A1A,Black,Matte,Winter
+L001,Etude,Fixing Tint,Lipstick,Cranberry Plum,#8B2C41,Plum,Matte,Winter
+B003,Etude,Lovely Cookie Blusher,Blush,Lavender Chiffon Cake,#D8B7DD,Lavender,Satin,Winter
+N001,Etude,Play Nail,Nail Color,RD301 Bloody Mary,#A92B2B,Red,Glossy,Winter
+N006,Etude,Play Nail,Nail Color,BL602 Blue Ice,#7DA8D6,Blue,Pearl,Winter
+E004,Etude,Look At My Eyes,Eyeshadow,PP501 Purple Romance,#9366B2,Purple,Satin,Winter
+EY001,Etude,Drawing Show Brush Liner,Eyeliner,Black,#1B1B1B,Black,Liquid,Winter
+EY003,Etude,Oh M’Eye Line,Eyeliner,Burgundy,#6C1F31,Burgundy,Liquid,Winter
+L007,Etude,Dear Darling Water Tint,Lipstick,Berry Ade,#C02150,Berry,Tint,Winter
+L002,NARS,Powermatte Lip Pigment,Lipstick,Don't Stop,#B00020,Red,Matte,Winter
+L004,NARS,Audacious Lipstick,Lipstick,Mona,#7B2B2B,Deep Red,Satin,Winter
+B003,NARS,Blush,Blush,Seduction,#7C1C2B,Burgundy,Matte,Winter
+E002,NARS,Single Eyeshadow,Eyeshadow,Stud,#8D7A98,Lavender,Satin,Winter
+E006,NARS,Single Eyeshadow,Eyeshadow,Demon Lover,#4F3979,Purple,Satin,Winter
+N001,NARS,Nail Polish (Limited Edition),Nail Color,Hunger,#D4213D,Red,Glossy,Winter
+N005,NARS,Nail Polish,Nail Color,Night Breed,#0F0F0F,Black,Matte,Winter
+EY001,NARS,High-Pigment Longwear Eyeliner,Eyeliner,Via Veneto,#0E0E0E,Black,Matte,Winter
+L008,NARS,Lipstick,Lipstick,Jungle Red,#B22222,Red,Matte,Winter
+E008,NARS,Single Eyeshadow,Eyeshadow,Argentina,#754F83,Violet,Metallic,Winter
+N008,NARS,Nail Polish,Nail Color,Endless Night,#2A2A2A,Charcoal,Matte,Winter
+L011,NARS,Lipstick,Lipstick,Liv,#3E1E2D,Deep Plum,Matte,Winter
+L001,Maybelline,SuperStay Matte Ink Lipstick,Lipstick,Pioneer,#B1132A,Red,Matte,Winter
+L004,Maybelline,SuperStay Vinyl Ink,Lipstick,Wicked,#8D0436,Plum,Glossy,Winter
+L008,Maybelline,Color Sensational Creamy Matte,Lipstick,Divine Wine,#5C1E2F,Wine,Matte,Winter
+B006,Maybelline,Cheek Heat Gel Cream Blush,Blush,Berry Flame,#AB3A53,Berry,Glossy,Winter
+E004,Maybelline,Color Tattoo 24HR Eyeshadow,Eyeshadow,Painted Purple,#884DA7,Purple,Satin,Winter
+N001,Maybelline,Color Show Nail Lacquer,Nail Color,Red Alert,#D2042D,Red,Glossy,Winter
+N003,Maybelline,Color Show Nail Lacquer,Nail Color,Molten Maroon,#5A1D28,Burgundy,Metallic,Winter
+N007,Maybelline,Color Show Nail Lacquer,Nail Color,Blackout,#0C0C0C,Black,Matte,Winter
+EY002,Maybelline,Hyper Easy Liquid Liner,Eyeliner,Pitch Black,#000000,Black,Satin,Winter
+EY003,Maybelline,TattooStudio Eyeliner Pencil,Eyeliner,Rich Amethyst,#522C7A,Purple,Matte,Winter
+EY006,Maybelline,The Colossal Kajal,Eyeliner,Super Black,#0A0A0A,Black,Matte,Winter
+EY007,Maybelline,TattooStudio Eyeliner Pencil,Eyeliner,Sparkling Silver,#C0C0C0,Silver,Shimmer,Winter
+L001,Fenty Beauty,Stunna Lip Paint,Lipstick,Uncensored,#C51F34,Red,Matte,Winter
+L005,Fenty Beauty,Mattemoiselle Plush Matte Lipstick,Lipstick,Griselda,#3C1E2E,Plum,Matte,Winter
+L008,Fenty Beauty,Icon Velvet Liquid Lipstick,Lipstick,MVP,#B4002E,Red,Velvet Matte,Winter
+E003,Fenty Beauty,Snap Shadows Eyeshadow Palette,Eyeshadow,Smoky,#4B4B4B,Grey,Satin,Winter
+E006,Fenty Beauty,Snap Shadows Palette,Eyeshadow,Cool Neutrals,#9A9DA1,Cool Grey,Satin,Winter
+N003,Fenty Beauty,Nail Polish (Conceptual Entry),Nail Color,Vampin’ It,#3A1A2A,Plum,Matte,Winter
+EY001,Fenty Beauty,Flypencil Longwear Pencil Eyeliner,Eyeliner,Cuz I'm Black,#000000,Black,Matte,Winter
+EY005,Fenty Beauty,Flyliner Liquid Eyeliner,Eyeliner,Batty Black,#1C1C1C,Black,Satin,Winter
+L003,NYX,Suede Matte Lipstick,Lipstick,Spicy,#C00038,Red,Matte,Winter
+L006,NYX,Soft Matte Lip Cream,Lipstick,Madrid,#932D33,Burgundy,Matte,Winter
+B005,NYX,Sweet Cheeks Matte Blush,Blush,Red Riot,#C1443A,Red,Matte,Winter
+E005,NYX,Ultimate Utopia Eyeshadow Palette,Eyeshadow,Urban Night,#2F2F4F,Deep Blue,Shimmer,Winter
+N004,NYX,Nail Lacquer (Conceptual Entry),Nail Color,Arctic Night,#2D3142,Navy,Matte,Winter
+EY001,NYX,Epic Ink Liner,Eyeliner,Black,#000000,Black,Matte,Winter
+EY005,NYX,Slide On Eye Pencil,Eyeliner,Jewel,#8B008B,Purple,Metallic,Winter
+L003,Tir Tir,Essence Soft Lip Balm,Lipstick,Sugar Plum,#A24A73,Plum,Sheer,Winter
+L004,Tir Tir,Velvet Touch Lip Cream,Lipstick,Cherry Wine,#9B2D30,Red,Velvet,Winter
+B003,Tir Tir,Velvet Cream Blush,Blush,Sangria,#912F40,Burgundy,Creamy,Winter
+E006,Tir Tir,Mood Tone Palette,Eyeshadow,Night Bloom,#4D3953,Plum,Matte,Winter
+N004,Tir Tir,Glossy Nail Enamel,Nail Color,Winter Night,#2C2B3C,Navy,Glossy,Winter
+EY001,Tir Tir,Define Line Eyeliner,Eyeliner,Jet Black,#000000,Black,Matte,Winter
+EY005,Tir Tir,Define Line Eyeliner,Eyeliner,Plum Smoke,#7B5879,Plum,Satin,Winter
+L004,Rare Beauty,Lip Soufflé Matte Lip Cream,Lipstick,Heroic,#9A2040,Berry,Matte,Winter
+B003,Rare Beauty,Soft Pinch Liquid Blush,Blush,Love,#E34234,Red,Matte,Winter
+E002,Rare Beauty,Stay Vulnerable Liquid Eyeshadow,Eyeshadow,Nearly Berry,#A94B6F,Berry,Creamy,Winter
+N002,Rare Beauty,Nail Harmony Collection,Nail Color,Berry Boost,#912F46,Berry,Glossy,Winter
+EY001,Rare Beauty,Perfect Strokes Matte Liquid Liner,Eyeliner,Rich Black,#000000,Black,Matte,Winter
+EY002,Rare Beauty,Stay Vulnerable Eye Liner Pencil,Eyeliner,Deep Plum,#5A2A5D,Plum,Satin,Winter
+L001,Lakme,9 to 5 Primer + Matte Lipstick,Lipstick,Crimson Catch,#B22222,Red,Matte,Unknown
+L002,Lakme,Absolute Face Stylist Blush Duos,Blush,Rose Blush,#F08080,Pink,Satin,Unknown
+L003,Lakme,Absolute Infinity Eyeshadow Palette,Eyeshadow,Midnight Magic,#4B0082,Purple,Shimmer,Unknown
+L004,Lakme,Eyeconic Kajal,Eyeliner,Classic Black,#000000,Black,Matte,Unknown
+CT001,Charlotte Tilbury,Matte Revolution Lipstick,Lipstick,Pillow Talk,#D4A29C,Nude Rose,Matte,Unknown
+CT002,Charlotte Tilbury,Cheek to Chic Blush,Blush,Ecstasy,#F4C2C2,Peach,Satin,Unknown
+CT003,Charlotte Tilbury,Eyes to Mesmerise,Eyeshadow,Oyster Pearl,#BFA6A0,Taupe,Cream,Unknown
+CT004,Charlotte Tilbury,Rock 'n' Kohl Eyeliner,Eyeliner,Bedroom Black,#1C1C1C,Black,Satin,Unknown
+H001,HUDA Beauty,Power Bullet Matte Lipstick,Lipstick,Third Date,#C1445B,Berry,Matte,Unknown
+H002,HUDA Beauty,Glowish Cheeky Vegan Blush,Blush,Healthy Peach,#F6A192,Peach,Soft Matte,Unknown
+H003,HUDA Beauty,Obsessions Eyeshadow Palette,Eyeshadow,Nude Light,#C3B091,Nude,Matte/Shimmer,Unknown
+H004,HUDA Beauty,Life Liner Quick 'N Easy,Eyeliner,Very Vanta,#0B0B0B,Black,Matte,Unknown
+M001,MAC,Retro Matte Lipstick,Lipstick,Ruby Woo,#B11226,Red,Matte,Unknown
+M002,MAC,Powder Blush,Blush,Melba,#F4A582,Coral,Matte,Unknown
+M003,MAC,Eyeshadow,Eyeshadow,Soft Brown,#A0522D,Brown,Matte,Unknown
+M004,MAC,Brushstroke Liner,Eyeliner,Brushblack,#101010,Black,Liquid,Unknown
+C001,Clinique,Pop Lip Colour + Primer,Lipstick,Plum Pop,#D15E9C,Plum,Satin,Unknown
+C002,Clinique,Cheek Pop,Blush,Ginger Pop,#E9967A,Coral,Satin,Unknown
+C003,Clinique,All About Shadow Duo,Eyeshadow,Like Mink,#8B7D7B,Neutral,Satin,Unknown
+C004,Clinique,Quickliner,Eyeliner,Intense Charcoal,#36454F,Grey,Matte,Unknown
+E001,Etude,Fixing Tint,Lipstick,Midnight Mauve,#915C83,Mauve,Matte,Unknown
+E002,Etude,Lovely Cookie Blusher,Blush,Grapefruit Jelly,#FFA07A,Coral,Matte,Unknown
+E003,Etude,Play Color Eyes,Eyeshadow,Caffeine Holic,#7B5D57,Coffee Brown,Matte/Shimmer,Unknown
+E004,Etude,Drawing Show Brush Liner,Eyeliner,Deep Brown,#3B2F2F,Brown,Liquid,Unknown
+N001,NARS,Audacious Lipstick,Lipstick,Anita,#B97A81,Rose,Satin,Unknown
+N002,NARS,Blush,Blush,Orgasm,#F59E8B,Peachy Pink,Shimmer,Unknown
+N003,NARS,Voyageur Eyeshadow Palette,Eyeshadow,Suede,#C0A69B,Neutral,Satin,Unknown
+N004,NARS,High-Pigment Longwear Eyeliner,Eyeliner,Via Veneto,#1A1A1A,Black,Matte,Unknown
+MB001,Maybelline,Superstay Matte Ink,Lipstick,Seductress,#C48189,Nude,Matte,Unknown
+MB002,Maybelline,Fit Me Blush,Blush,Nude Peach,#F7C6A3,Peach,Matte,Unknown
+MB003,Maybelline,The Nudes Eyeshadow Palette,Eyeshadow,Universal Taupe,#9A7E73,Taupe,Matte/Shimmer,Unknown
+MB004,Maybelline,Hyper Easy Liquid Eyeliner,Eyeliner,Pitch Black,#000000,Black,Liquid,Unknown
+F001,Fenty Beauty,Stunna Lip Paint,Lipstick,Uncuffed,#B67C84,Rose Mauve,Matte,Unknown
+F002,Fenty Beauty,Cheeks Out Freestyle Cream Blush,Blush,Petal Poppin,#FAABAE,Pink,Cream,Unknown
+F003,Fenty Beauty,Snap Shadows Mix & Match,Eyeshadow,Cool Neutrals,#A89C94,Cool Taupe,Matte/Shimmer,Unknown
+F004,Fenty Beauty,Flyliner,Eyeliner,Cuz I'm Black,#111111,Black,Liquid,Unknown
+NYX001,NYX,Soft Matte Lip Cream,Lipstick,Cannes,#C08081,Pink Brown,Matte,Unknown
+NYX002,NYX,Sweet Cheeks Creamy Powder Blush,Blush,Bang Bang,#E97451,Coral,Matte,Unknown
+NYX003,NYX,Ultimate Shadow Palette,Eyeshadow,Warm Neutrals,#A1866F,Warm Neutral,Mixed,Unknown
+NYX004,NYX,Epic Ink Liner,Eyeliner,Black,#0D0D0D,Black,Waterproof,Unknown
+T001,Tir Tir,My Glow Lip Tint,Lipstick,Coral Bloom,#FF7F50,Coral,Glossy,Unknown
+T002,Tir Tir,Blending Cream Blusher,Blush,Soft Rose,#F8C8DC,Rose,Cream,Unknown
+T003,Tir Tir,Mood Shadow Palette,Eyeshadow,Rosy Beige,#C9ADA7,Neutral,Matte,Unknown
+T004,Tir Tir,Perfect Edge Liner,Eyeliner,Espresso,#3E2723,Brown,Matte,Unknown
+R001,Rare Beauty,Lip Soufflé Matte Lip Cream,Lipstick,Courage,#B35B72,Berry Rose,Soft Matte,Unknown
+R002,Rare Beauty,Soft Pinch Liquid Blush,Blush,Happy,#FF9AA2,Cool Pink,Dewy,Unknown
+R003,Rare Beauty,Discovery Eyeshadow Palette,Eyeshadow,True to Myself,#B68F8F,Mauve Neutral,Satin/Matte,Unknown
+R004,Rare Beauty,Perfect Strokes Matte Liquid Liner,Eyeliner,Matte Black,#111111,Black,Matte,Unknown
+L005,Lakme,Color Crush Nail Art,Nail Color,Chrome Silver,#C0C0C0,Silver,Metallic,Unknown
+CT005,Charlotte Tilbury,Nail Magic Polish,Nail Color,Iconic Red,#C8102E,Red,Glossy,Unknown
+H005,HUDA Beauty,Nail Lacquer,Nail Color,Nude Latte,#D8B4A6,Nude,Cream,Unknown
+M005,MAC,Studio Nail Lacquer,Nail Color,Midnight Storm,#191970,Navy,Glossy,Unknown
+C005,Clinique,A Different Nail Enamel,Nail Color,Grape Ice,#B57EDC,Lavender,Shimmer,Unknown
+E005,Etude,Play Nail Polish,Nail Color,Coral Soda,#FF7F50,Coral,Glossy,Unknown
+N005,NARS,Nail Polish,Nail Color,Hunger,#C72C48,Raspberry,Satin,Unknown
+MB005,Maybelline,Color Show Nail Lacquer,Nail Color,Bare It All,#EADDCB,Beige,Cream,Unknown
+F005,Fenty Beauty,Nailz By Fenty,Nail Color,Uninvited,#000000,Black,Matte,Unknown
+NYX005,NYX,Nail Polish,Nail Color,Dusty Rose,#DCAE96,Rose,Cream,Unknown
+T005,Tir Tir,Mood Nail Polish,Nail Color,Blushed Apricot,#FDAE94,Apricot,Glossy,Unknown
+R005,Rare Beauty,Kind Nails,Nail Color,Serene Mauve,#B48E9D,Mauve,Satin,Unknown
